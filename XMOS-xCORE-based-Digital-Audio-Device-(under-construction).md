@@ -12,9 +12,9 @@ I started this project since I had conceived an idea where interpolation proces 
 ### About SSDAC
 SSDAC does not use FIR filter based oversampling technique, but performs interpolation with infinite cubic spline curve.
 Original SSDAC was implemented on FPGA based hardware logic, refer an [article](https://www.cqpub.co.jp/toragi/2008-2020/tabid/879/Default.html) published on Transistor Gijyutsu, issue of October 2018. 
+## OLED module
+‎SH1106 driver chip based 128 x 64 dot, 1.3 inch monochrome OLED module. 
 
-## OLED
-
-秋月で売っている [0.96インチ、128 x 64 ドットのOLED ](https://akizukidenshi.com/catalog/g/gP-12031/) 。演奏中のファイルやフォルダを表示させる。
+ 演奏中のファイルやフォルダを表示させる。
 
  
