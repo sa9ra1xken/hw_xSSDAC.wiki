@@ -14,7 +14,8 @@ SSDAC does not use FIR filter based oversampling technique, but performs interpo
 Original SSDAC was implemented on FPGA based hardware logic, refer an [article](https://www.cqpub.co.jp/toragi/2008-2020/tabid/879/Default.html) published on Transistor Gijyutsu, issue of October 2018. 
 ## OLED module
 ‎SH1106 driver chip based 128 x 64 dot, 1.3 inch monochrome OLED module. 
-
- 演奏中のファイルやフォルダを表示させる。
+![](https://github.com/sa9ra1xken/hw_xSSDAC/blob/master/document/OLED_photo.jpg)
+![](https://github.com/sa9ra1xken/hw_xSSDAC/blob/master/document/OLED_DWG.jpg)
+![](https://github.com/sa9ra1xken/hw_xSSDAC/blob/master/document/OLED_SCH.jpg)
 
  
