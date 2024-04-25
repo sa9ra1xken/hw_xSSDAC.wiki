@@ -1,7 +1,8 @@
 I have built a audio DA converter board featured XMOS xCORE embeded I have built a audio DA converter board featured XMOS xCORE embeded processor device.
 The board functions as USB audio class output device or Micro SD music player.
 
-![](https://github.com/sa9ra1xken/hw_xSSDAC/blob/master/Doc/xSSDAC_photo.jpg)
+![](https://github.com/sa9ra1xken/hw_xSSDAC/blob/master/document/block_diagram.png)
+
 # Hardware Configuration
 ![](https://github.com/sa9ra1xken/hw_xSSDAC/blob/master/Doc/block_diagram.png)
 ## Processor
