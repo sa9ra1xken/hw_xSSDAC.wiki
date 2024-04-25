@@ -2,6 +2,7 @@
 I have built a audio DA converter board featured XMOS xCORE embeded I have built a audio DA converter board featured XMOS xCORE embeded processor device.　
 The board functions as USB audio class output device or Micro SD music player.
 # Hardware Configuration
+![](figs/block_diagram.png)
 ## Processor
 XU216-256-TQ128 device from XMOS [xCORE-200](https://www.xmos.com/xcore-200). The device cocsists of two Tiles, each of them are capable to run maximum of eight logical cores in paralel. Device also built-in 256K byte SRAM and USB PHY.
 ## DA converter
