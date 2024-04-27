@@ -30,6 +30,9 @@ dac --> opa;
 opa --> output;
 processor -. i2c .-> clock;
 
+clock --> processor;
+clock --> dac;
+
 ```
 
 ## Processor
