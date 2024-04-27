@@ -43,3 +43,5 @@ TI DAC8811, industrial 16-bit multibit DAC with SPI interface.
 ‎SSH1106 controller based 128 x 64 dot, 1.3 inch monochrome OLED module with i2c interface.
 This module looks avairable on several net shops by serching with above specification but manufacture and model is unclear.
 Let me post some detail information here [OLED info](https://github.com/sa9ra1xken/hw_xSSDAC/wiki/OLED). 
+## Audio Master Clock
+Skyworks Si5351A-B-GT
