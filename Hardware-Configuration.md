@@ -1,6 +1,3 @@
-
-# Hardware Configuration
-
 ```mermaid
 graph LR;
 host[USB Host];
